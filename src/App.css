@@ -1,0 +1,38 @@
+body {
+  background-color: rgb(209, 212, 237);
+  margin: 3% 5% 3% 5%;
+  border: 3px solid black;
+  border-radius: 20px;
+  min-height: 100vh;
+}
+
+.board{
+  margin: 0% 25% 0px 36%;
+}
+
+.button {
+  width: 130px;
+  height: 130px;
+  background-color: rgba(88, 233, 255, 0.404);
+  border: 1px solid black;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  color: rgb(67, 77, 66); 
+  text-align: center;
+}
+
+
+.board-row {
+  display: flex;
+} 
+
+.status{
+  text-align: center;
+
+  color: brown;
+  font-size: x-large;
+  border: 2px solid rgb(249, 255, 248);
+  border-radius: 40px ;
+  margin: 0% 43% 3% 43%;
+}
